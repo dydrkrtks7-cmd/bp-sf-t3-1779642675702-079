@@ -16,6 +16,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://idae-karaoke-note.nrb-mapo-hub.xyz/posts.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://idae-karaoke-note.nrb-mapo-hub.xyz/posts/field_note-002-1fy4hk7.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -57,11 +62,6 @@
   </url>
   <url>
     <loc>https://idae-karaoke-note.nrb-mapo-hub.xyz/posts/review-001-1fy4hk7.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://idae-karaoke-note.nrb-mapo-hub.xyz/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
